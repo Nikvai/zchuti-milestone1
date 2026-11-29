@@ -4,7 +4,14 @@
 הפלט הוא הערכה ראשונית לצורכי הדגמה בלבד.
 
 מגישים: [רזניק ניקיטה]  |  commit מוגש: `[3a2e0cc61ff5ef086aa4a1f0ab28dd4c69de7344]`
+ 
+ ## הרצה ב-Google Colab (חובה)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nikvai/zchuti-milestone1/blob/main/Milestone1_Agent_Colab.ipynb)
+
+1. פתח את המחברת `Milestone1_Agent_Colab.ipynb` ב-Google Colab דרך הקישור שלעיל.
+2. בסביבה נקייה, בחר **Runtime → Disconnect and delete runtime** (אם נדרש) ולאחר מכן **Runtime → Run all**.
+3. המחברת משכפלת את המאגר, מתקינה את `requirements.txt`, מריצה `pytest -q` (מודל מדומה ללא מפתח API), ומריצה את הדגמת הסוכן, הכשל הזמני, ההערכה והשוואת ההקשר.
 
 
 ## הרצה מקומית
