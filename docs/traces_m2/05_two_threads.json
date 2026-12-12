@@ -1,0 +1,25 @@
+{
+  "thread-a": {
+    "profile": {
+      "age": 40,
+      "is_student": false,
+      "employed": true,
+      "monthly_income": 9000
+    },
+    "eligible_ids": [],
+    "next": [],
+    "messages": 12
+  },
+  "thread-b": {
+    "profile": {
+      "age": 26,
+      "is_student": true,
+      "monthly_income": 4000
+    },
+    "eligible_ids": [],
+    "next": [
+      "ask_user"
+    ],
+    "messages": 17
+  }
+}

@@ -1,0 +1,47 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake(intake)
+	guard(guard)
+	decide(decide)
+	apply_profile(apply_profile)
+	tools(tools)
+	ask_user(ask_user)
+	reject_action(reject_action)
+	finalize(finalize)
+	refuse(refuse)
+	stop_failure(stop_failure)
+	stop_budget(stop_budget)
+	stop_clarify(stop_clarify)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake;
+	apply_profile -.-> decide;
+	apply_profile -.-> stop_budget;
+	ask_user -.-> decide;
+	ask_user -.-> stop_budget;
+	decide -.-> apply_profile;
+	decide -.-> ask_user;
+	decide -.-> finalize;
+	decide -.-> reject_action;
+	decide -.-> stop_clarify;
+	decide -.-> tools;
+	guard -.-> decide;
+	guard -.-> refuse;
+	intake --> guard;
+	reject_action -.-> decide;
+	reject_action -.-> stop_budget;
+	tools -.-> decide;
+	tools -.-> stop_budget;
+	tools -.-> stop_failure;
+	finalize --> __end__;
+	refuse --> __end__;
+	stop_budget --> __end__;
+	stop_clarify --> __end__;
+	stop_failure --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
